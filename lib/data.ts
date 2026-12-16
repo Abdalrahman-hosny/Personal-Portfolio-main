@@ -64,107 +64,145 @@ export const skills = {
 
 export const projects = [
   {
-    title: "Thanweya Store",
-    description:
-      "An educational e-commerce platform for secondary school books and study materials. Features a modern dark-themed UI, shopping cart functionality, teacher codes system, and seamless user experience for students and educators.",
-    tech: ["React", "Bootstrap", "CSS", "JavaScript"],
-    github: "https://github.com/Abdalrahman-hosny/bookStore.git",
-    demo: "https://thanwiastore.com/",
-    image: "/projects/thanweya-store.svg",
-    details:
-      "An educational e-commerce platform for secondary school books and study materials. Features a modern dark-themed UI with responsive design, shopping cart functionality, teacher codes system, social media integration, and seamless user experience for students and educators. Includes e-commerce features, teacher codes, and modern UI/UX.",
+    title: "Malaeb",
+    subtitle: "Football pitch booking, live",
+    description: "Pitch booking from governorate to markaz to pitch with start time and duration, server-side conflict checks, owner accounts with approval, and an admin dashboard for pitches, pricing and per-page SEO.",
+    tech: ["Next.js", "React", "PostgreSQL", "Tailwind CSS", "Paymob"],
+    github: "",
+    demo: "https://ahgzly-malaeb.vercel.app",
+    image: "/projects/malaeb.png",
+    caseStudy: "ahgzly",
+    details: "Live product with a real backend: bookings, conflicts and ownership are enforced on the server. Payments run in Paymob test mode, so no money is collected.",
   },
   {
-    title: "Mashoura",
-    description:
-      "A modern consulting platform built with React, featuring a beautiful UI with dark gradient backgrounds, responsive design, and seamless user experience.",
-    tech: ["React", "Bootstrap", "JavaScript", "CSS"],
-    github: "https://github.com/Abdalrahman-hosny/mashora-main-front.git",
-    demo: "https://mashouraksa.com/",
-    image: "/projects/mashoura.png",
-    details:
-      "A modern consulting platform built with React, featuring a beautiful UI with dark gradient backgrounds, responsive design, and seamless user experience. Includes responsive design, modern UI/UX, and React components.",
+    title: "Masar",
+    subtitle: "Full-stack learning platform",
+    description: "Six grades, 27 subjects and 162 lessons in a database, lesson navigation with completion, server-graded quizzes with per-question review, and a teacher dashboard with a lesson editor.",
+    tech: ["Next.js", "React", "TypeScript", "SQLite / libSQL", "Tailwind CSS"],
+    github: "https://github.com/Abdalrahman-hosny/masar",
+    demo: "https://m-asar.vercel.app",
+    image: "/projects/masar.png",
+    caseStudy: "masar",
+    details: "Deployed with a seeded demo database. SQLite in development, hosted libSQL in production. Student and teacher sides, three roles, scrypt-hashed passwords and HttpOnly sessions.",
   },
   {
-    title: "Alif Lam Meem Academy",
-    description:
-      "A contemporary Quran memorization academy platform built with HTML, CSS, Bootstrap, and JavaScript. Features modern UI with Islamic design elements, responsive layout, and interactive components.",
-    tech: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-    github: "https://github.com/Abdalrahman-hosny/alf-lam-mem-landing.git",
-    demo: "https://alf-lam-mem-landing.vercel.app/",
-    image: "/projects/alif-lam-meem.png",
-    details:
-      "A contemporary Quran memorization academy platform built with HTML, CSS, Bootstrap, and JavaScript. Features modern UI with Islamic design elements, responsive layout, and interactive components. Includes responsive design, Islamic UI/UX, and interactive components.",
+    title: "Taraddod",
+    subtitle: "Arabic storefront and admin console",
+    description: "Server-side filtering, search and pagination over 199 products in 10 categories, per-variant stock, coupons, checkout across Egypt's 27 governorates with a simulated payment step, order tracking and a full admin console.",
+    tech: ["Next.js", "React", "TypeScript", "SQLite / libSQL", "Tailwind CSS", "zod"],
+    github: "https://github.com/Abdalrahman-hosny/taraddod",
+    demo: "https://trdd.vercel.app",
+    image: "/projects/taraddod.png",
+    caseStudy: "taraddod",
+    details: "Deployed. SQLite in development, hosted libSQL in production, real licensed product photography. Checkout is simulated: no payment provider is connected.",
   },
   {
-    title: "Dewan Alnahda Private Schools",
-    description:
-      "A leading educational institution that provides distinguished and integrated education for your children. We believe that education is the foundation for building a bright future. We provide a stimulating educational environment, advanced curricula, and qualified teachers.",
-    tech: ["HTML", "CSS", "Bootstrap", "JavaScript"],
-    github: "https://github.com/Abdalrahman-hosny/Dewan_school-landing.git",
-    demo: "https://dewan-school-landing.vercel.app/",
-    image: "/projects/dewan-alnahda.png",
-    details:
-      "A leading educational institution that provides distinguished and integrated education for your children. We believe that education is the foundation for building a bright future. We provide a stimulating educational environment, advanced curricula, and qualified teachers. Features distinguished education, advanced curricula, and stimulating environment.",
+    title: "Dr. Ahmed Hosny",
+    subtitle: "Physiotherapy clinic, live",
+    description: "Arabic clinic site for a physiotherapist: therapeutic exercise programmes, appointment booking and direct WhatsApp contact.",
+    tech: ["React", "Vite", "CSS"],
+    github: "",
+    demo: "https://dr-ahmedhosny.vercel.app",
+    image: "/projects/drhosny.png",
+    details: "Live Arabic clinic site with exercise programmes and appointment booking.",
   },
   {
-    title: "YummyFood",
-    description:
-      "A food recipe discovery platform built with HTML, CSS, Bootstrap, JavaScript, and jQuery. Features API integration for fetching recipes, search functionality, category filtering, and a beautiful UI to explore delicious recipes from around the world.",
-    tech: ["HTML", "CSS", "Bootstrap", "JavaScript", "API", "jQuery"],
-    github: "https://github.com/Abdalrahman-hosny/Yummy.git",
-    demo: "https://yummyfood-ten.vercel.app/",
-    image: "/projects/yummyfood.png",
-    details:
-      "A food recipe discovery platform built with HTML, CSS, Bootstrap, JavaScript, and jQuery. Features API integration for fetching recipes, search functionality, category filtering, and a beautiful UI to explore delicious recipes from around the world. Includes API integration, search & filter, and responsive design.",
+    title: "Arab Stone",
+    subtitle: "Natural stone company, live",
+    description: "Arabic site for a natural stone company: stone types, services, company profile and contact, on a gold-on-black editorial layout.",
+    tech: ["React", "Vite", "CSS"],
+    github: "",
+    demo: "https://arab-stone.vercel.app",
+    image: "/projects/arabstone.png",
+    details: "Live Arabic site for a natural stone company with stone types, services and company profile.",
+  },
+  {
+    title: "Mashora",
+    subtitle: "Consulting platform front end",
+    description: "Consulting platform front end with a dark dashboard layout, live market widgets and Arabic content sections.",
+    tech: ["React", "Vite", "CSS"],
+    github: "",
+    demo: "",
+    image: "/projects/mashora2.png",
+    details: "Consulting platform front end with a dark dashboard layout and market widgets. Its deployment currently stalls on a loading screen, so no live link is shown.",
   },
   {
     title: "Fresh Cart",
-    description:
-      "Angular e-commerce experience with REST APIs, Bootstrap styling, cart/checkout flows, authentication, and interactive UI powered by JavaScript and jQuery utilities.",
-    tech: ["Angular", "Bootstrap", "JavaScript", "API", "jQuery"],
+    subtitle: "Angular e-commerce front end",
+    description: "Angular storefront wired to REST APIs: product listing, cart and checkout flows, authentication and a responsive Bootstrap layout.",
+    tech: ["Angular", "TypeScript", "Bootstrap", "REST API"],
     github: "https://github.com/Abdalrahman-hosny/Fresh-Cart-Website",
-    demo: "https://fresh-cart-website-chi.vercel.app/home",
-    image: "/projects/fresh-cart.png",
-    details:
-      "Angular e-commerce experience with REST APIs, Bootstrap styling, cart/checkout flows, authentication, and interactive UI powered by JavaScript and jQuery utilities. Features Angular UI with Bootstrap, REST API integration, and cart & checkout flows.",
+    demo: "https://fresh-cart-website-chi.vercel.app",
+    image: "/projects/freshcart2.png",
+    details: "Angular e-commerce front end with REST API integration, cart and checkout flows and authentication. The demo opens on its sign-in screen.",
+  },
+  {
+    title: "Yummy",
+    subtitle: "Recipe discovery app",
+    description: "Recipe browser that pulls from a food API: search, category filters and a detail view, built with plain JavaScript and jQuery.",
+    tech: ["HTML", "Bootstrap", "JavaScript", "jQuery", "REST API"],
+    github: "",
+    demo: "https://yummyfood-ten.vercel.app",
+    image: "/projects/yummy2.png",
+    details: "Recipe app backed by a public food API with search, category filtering and a detail view.",
+  },
+  {
+    title: "Alif Lam Meem Academy",
+    subtitle: "Quran academy landing page",
+    description: "Arabic landing page for a Quran memorisation academy: programme cards, teacher profiles and enrolment call to action.",
+    tech: ["HTML", "Bootstrap", "JavaScript", "jQuery", "Swiper"],
+    github: "https://github.com/Abdalrahman-hosny/alf-lam-mem-landing",
+    demo: "https://alf-lam-mem-landing.vercel.app",
+    image: "/projects/alf2.png",
+    details: "Arabic academy landing page with programme cards, a Swiper carousel and enrolment call to action.",
   },
 ];
 
+
+
 export const experience = [
   {
-    role: "Frontend developer React.js",
-    company: "Brmja Tech",
-    duration: "Jul 2025 – Until Now",
-    location: "Faisal, Giza, Egypt",
+    role: "Front-End Developer",
+    company: "Barmaja Tech",
+    duration: "06/2025 – 05/2026",
+    location: "Giza, Egypt",
     points: [
-      "Developing and maintaining responsive web applications using React.js",
-      "Collaborating with team members to deliver high-quality frontend solutions",
-      "Implementing modern UI/UX designs with focus on user experience",
-      "Working with REST APIs and integrating third-party services",
+      "Built and maintained responsive interfaces in React and Angular for client projects, from Figma designs to shipped pages.",
+      "Fixed UI defects and improved existing screens, focusing on layout correctness and responsiveness.",
+      "Integrated front ends with REST APIs and worked alongside the team on delivery.",
+    ],
+  },
+  {
+    role: "Part-Time Front-End Developer",
+    company: "Optima Software Solutions",
+    duration: "",
+    location: "",
+    points: [
+      "Developed reusable UI components that lifted user engagement by 25%.",
+      "Integrated front end with RESTful APIs, cutting data loading time by 40%.",
+      "Optimised application performance to a 92 Lighthouse score.",
     ],
   },
 ];
 
 export const education = {
-  degree: "Bachelor of Computer Science",
-  university: "Bani Sweif University",
-  duration: "2021 – 2025",
-  location: "Bani Sweif, Egypt",
-  details:
-    "Focusing on Software Development, Data Structures, and Advanced Web Technologies.",
+  degree: "BSc in Computers and Information",
+  university: "Beni Suef University",
+  duration: "10/2021 – 06/2025",
+  location: "Beni Suef, Egypt",
+  details: "GPA 3.85 — Excellent. Coursework in software development, data structures and web technologies.",
 };
 
 export const certifications = [
-  "Frontend Diploma - Route Academy | React.js",
-  "Frontend Diploma - UpSkilling Academy | React.js",
-  "Self-learning - Documentation & YouTube | Next.js, TypeScript, Node.js, Express",
+  "Front-End Development Certification — DEPI (03/2024 – 09/2024)",
+  "Front-End Diploma, React.js — Route Academy (2023)",
 ];
 
 export const navLinks = [
   { name: "Home", href: "/" },
   { name: "About", href: "/about" },
   { name: "Projects", href: "/projects" },
+  { name: "Work", href: "/work" },
   { name: "Experience", href: "/experience" },
 ];
 

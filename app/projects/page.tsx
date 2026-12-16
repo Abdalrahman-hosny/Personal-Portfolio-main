@@ -14,13 +14,13 @@ export const metadata: Metadata = {
   description:
     "Explore my portfolio of web development projects built with React.js, Angular, Bootstrap, and modern web technologies. Showcasing real-world applications including consulting platforms, e-commerce apps, and educational tools.",
   alternates: {
-    canonical: "https://protfilo-ruddy.vercel.app/projects",
+    canonical: "https://ahosny.vercel.app/projects",
   },
   openGraph: {
     title: "Projects Portfolio - Abdalrahman Hosny | Frontend Developer",
     description:
       "Explore my portfolio of modern web applications built with React.js, Angular, and cutting-edge technologies.",
-    url: "https://protfilo-ruddy.vercel.app/projects",
+    url: "https://ahosny.vercel.app/projects",
     images: [
       {
         url: "/landing.png",

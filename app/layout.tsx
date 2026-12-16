@@ -14,7 +14,7 @@ const jakarta = Plus_Jakarta_Sans({
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://protfilo-ruddy.vercel.app"),
+  metadataBase: new URL("https://ahosny.vercel.app"),
   title: {
     default: "Abdalrahman Hosny | Frontend Developer | React.js & Angular Specialist",
     template: "%s | Abdalrahman Hosny - Frontend Developer",
@@ -45,11 +45,11 @@ export const metadata: Metadata = {
     "Modern Web Apps",
     "Progressive Web Apps",
   ],
-  authors: [{ name: "Abdalrahman Hosny", url: "https://protfilo-ruddy.vercel.app" }],
+  authors: [{ name: "Abdalrahman Hosny", url: "https://ahosny.vercel.app" }],
   creator: "Abdalrahman Hosny",
   publisher: "Abdalrahman Hosny",
   alternates: {
-    canonical: "https://protfilo-ruddy.vercel.app",
+    canonical: "https://ahosny.vercel.app",
   },
   formatDetection: {
     email: false,
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     title: "Abdalrahman Hosny | Frontend Developer | React.js & Angular Specialist",
     description:
       "Passionate Frontend Developer specializing in React.js and Angular. Building elegant, efficient, and user-friendly web applications.",
-    url: "https://protfilo-ruddy.vercel.app",
+    url: "https://ahosny.vercel.app",
     siteName: "Abdalrahman Hosny - Frontend Developer Portfolio",
     images: [
       {

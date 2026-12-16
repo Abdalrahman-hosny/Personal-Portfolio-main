@@ -4,7 +4,7 @@ import React from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Home, User, Briefcase, FolderOpen, MessageSquare } from "lucide-react";
+import { Home, User, Briefcase, FolderOpen, FolderKanban, MessageSquare } from "lucide-react";
 import { cn } from "@/lib/utils";
 
 const navItems = [
@@ -12,6 +12,7 @@ const navItems = [
   { name: "About", href: "/about", icon: User },
   { name: "Experience", href: "/experience", icon: Briefcase },
   { name: "Projects", href: "/projects", icon: FolderOpen },
+  { name: "Work", href: "/work", icon: FolderKanban },
   { name: "Contact", href: "/contact", icon: MessageSquare },
 ];
 

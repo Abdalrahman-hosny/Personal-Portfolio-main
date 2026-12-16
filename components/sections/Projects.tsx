@@ -11,16 +11,19 @@ import {
 } from "framer-motion";
 import { Github, ExternalLink, X, FolderOpen } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 // Define type based on data structure
 interface Project {
   title: string;
+  subtitle?: string;
   description: string;
   tech: string[];
   github: string;
   demo: string;
   image: string;
   details?: string;
+  caseStudy?: string;
 }
 
 function ProjectCard({
@@ -52,6 +55,8 @@ function ProjectCard({
   const rotateX = useTransform(mouseY, [-300, 300], [10, -10]);
   const rotateY = useTransform(mouseX, [-300, 300], [-10, 10]);
 
+  const cardHref = project.caseStudy ? `/work/${project.caseStudy}` : project.demo || "";
+
   return (
     <motion.div
       initial={{ opacity: 0, y: 20 }}
@@ -65,11 +70,23 @@ function ProjectCard({
       style={{ perspective: 1000 }}
       className="h-full will-change-transform"
     >
+      <Link
+        href={cardHref || "#"}
+        target={cardHref.startsWith("http") ? "_blank" : undefined}
+        rel={cardHref.startsWith("http") ? "noopener noreferrer" : undefined}
+        onClick={(e) => {
+          if (!cardHref) {
+            e.preventDefault();
+            onClick();
+          }
+        }}
+        aria-label={project.title}
+        className="block h-full"
+      >
       <motion.div
         style={{ rotateX, rotateY, transformStyle: "preserve-3d" }}
         onMouseMove={onMouseMove}
         onMouseLeave={onMouseLeave}
-        onClick={onClick}
         className="group relative h-full w-full rounded-3xl bg-[#1f1f1f] border border-white/5 p-4 transition-all duration-200 cursor-pointer overflow-hidden flex flex-col"
         suppressHydrationWarning
       >
@@ -99,11 +116,31 @@ function ProjectCard({
           <h3 className="text-xl md:text-2xl font-bold font-outfit text-white group-hover:text-primary transition-colors">
             {project.title}
           </h3>
+          {project.subtitle && (
+            <p className="mt-1 text-xs text-neutral-400 font-medium line-clamp-1">
+              {project.subtitle}
+            </p>
+          )}
+          <p className="mt-2 min-h-[2.1em] text-[10px] uppercase tracking-wider leading-snug text-primary/70">
+            {project.tech.slice(0, 4).join(" · ")}
+          </p>
           <p className="text-sm text-neutral-400 font-medium tracking-wider uppercase mt-1 opacity-0 group-hover:opacity-100 transition-opacity transform translate-y-2 group-hover:translate-y-0 duration-300">
             {projectsContent.btnDetails}
           </p>
         </div>
+        <button
+          type="button"
+          onClick={(e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            onClick();
+          }}
+          className="relative z-20 mt-2 text-[11px] font-bold uppercase tracking-wider text-neutral-400 hover:text-primary transition-colors"
+        >
+          Details
+        </button>
       </motion.div>
+      </Link>
     </motion.div>
   );
 }
@@ -168,7 +205,7 @@ export function Projects() {
                   initial={{ opacity: 0, scale: 0.9, y: 20 }}
                   animate={{ opacity: 1, scale: 1, y: 0 }}
                   exit={{ opacity: 0, scale: 0.9, y: 20 }}
-                  className="relative w-full max-w-3xl bg-card border border-border/50 rounded-3xl shadow-lg overflow-hidden h-[85vh] flex flex-col z-50"
+                  className="relative w-full max-w-3xl bg-card border border-border/50 rounded-3xl shadow-lg overflow-hidden max-h-[90vh] h-[85vh] flex flex-col z-50"
                 >
                   <button
                     onClick={() => setSelectedProject(null)}
@@ -178,7 +215,7 @@ export function Projects() {
                   </button>
 
                   {/* Top Image Section - 45% Height */}
-                  <div className="relative w-full h-[45%] shrink-0 bg-neutral-900 overflow-hidden">
+                  <div className="relative w-full h-[34%] sm:h-[45%] shrink-0 bg-neutral-900 overflow-hidden">
                     {/* Ambient Background Blur */}
                     <Image
                       src={selectedProject.image}
@@ -225,25 +262,46 @@ export function Projects() {
                       </div>
                     </div>
 
-                    <div className="mt-auto grid grid-cols-2 gap-4 pt-4 border-t border-border/50">
-                      <a
-                        href={selectedProject.github}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#1f1f1f] text-slate-200 border border-white/10 hover:border-primary/30 hover:bg-primary/10 transition-all font-bold text-sm"
+                    {selectedProject.caseStudy && (
+                      <Link
+                        href={`/work/${selectedProject.caseStudy}`}
+                        className="mb-3 flex items-center justify-center gap-2 py-3 rounded-xl border border-primary/30 text-primary hover:bg-primary/10 transition-all font-bold text-sm"
                       >
-                        <Github className="w-4 h-4" />
-                        {projectsContent.btnGithub}
-                      </a>
-                      <a
-                        href={selectedProject.demo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-primary via-primary/95 to-primary/90 hover:from-primary/90 hover:via-primary/85 hover:to-primary/80 text-slate-900 font-bold hover:-translate-y-0.5 transition-all duration-200 text-sm"
-                      >
-                        <ExternalLink className="w-4 h-4" />
-                        {projectsContent.btnDemo}
-                      </a>
+                        Read the case study →
+                      </Link>
+                    )}
+
+                    <div className="mt-auto sticky bottom-0 grid grid-cols-2 gap-4 border-t border-border/50 bg-card pt-4 pb-1">
+                      {selectedProject.github ? (
+                        <a
+                          href={selectedProject.github}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#1f1f1f] text-slate-200 border border-white/10 hover:border-primary/30 hover:bg-primary/10 transition-all font-bold text-sm"
+                        >
+                          <Github className="w-4 h-4" />
+                          {projectsContent.btnGithub}
+                        </a>
+                      ) : (
+                        <span className="flex items-center justify-center gap-2 py-3 rounded-xl bg-[#1f1f1f] text-slate-500 border border-white/5 text-sm">
+                          Private code
+                        </span>
+                      )}
+                      {selectedProject.demo ? (
+                        <a
+                          href={selectedProject.demo}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="flex items-center justify-center gap-2 py-3 rounded-xl bg-gradient-to-r from-primary via-primary/95 to-primary/90 hover:from-primary/90 hover:via-primary/85 hover:to-primary/80 text-slate-900 font-bold hover:-translate-y-0.5 transition-all duration-200 text-sm"
+                        >
+                          <ExternalLink className="w-4 h-4" />
+                          {projectsContent.btnDemo}
+                        </a>
+                      ) : (
+                        <span className="flex items-center justify-center gap-2 py-3 rounded-xl border border-white/5 bg-[#1f1f1f] text-slate-500 text-sm">
+                          No public demo
+                        </span>
+                      )}
                     </div>
                   </div>
                 </motion.div>

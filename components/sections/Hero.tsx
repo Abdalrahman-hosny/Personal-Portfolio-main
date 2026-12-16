@@ -156,8 +156,8 @@ export function Hero() {
             </Link>
 
             <a
-              href="/Abdalrahman Hosny - Frontend Developer.pdf"
-              download
+              href="/abdalrahman.pdf"
+              download="abdalrahman.pdf"
               className="group w-full sm:w-auto px-8 py-4 bg-[#1f1f1f] text-primary font-bold rounded-xl border border-white/10 hover:bg-primary/10 hover:border-primary/30 hover:-translate-y-0.5 transition-all duration-200 flex items-center justify-center gap-2"
             >
               <Download className="w-5 h-5 group-hover:-translate-y-0.5 transition-transform duration-200" />

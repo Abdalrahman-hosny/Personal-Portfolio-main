@@ -13,13 +13,13 @@ export const metadata: Metadata = {
   description:
     "Learn more about Abdalrahman Hosny, a passionate Frontend Developer specializing in React.js and Angular. Discover my journey, skills, and professional background.",
   alternates: {
-    canonical: "https://protfilo-ruddy.vercel.app/about",
+    canonical: "https://ahosny.vercel.app/about",
   },
   openGraph: {
     title: "About Me - Abdalrahman Hosny | Frontend Developer",
     description:
       "Passionate Frontend Developer skilled in React.js, Angular, TypeScript, and modern web development. Learn about my journey and expertise.",
-    url: "https://protfilo-ruddy.vercel.app/about",
+    url: "https://ahosny.vercel.app/about",
     images: [
       {
         url: "/landing.png",

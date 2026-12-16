@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 import { Mail, Copyright } from "lucide-react";
 import { SiGithub, SiLinkedin } from "react-icons/si";
@@ -189,12 +190,9 @@ export function LeftSidebar() {
             <Copyright className="w-3 h-3" />
             <span>
               {2025}{" "}
-              <a
-                href="https://protfilo-ruddy.vercel.app"
-                className="font-bold text-primary"
-              >
+              <Link href="/" className="font-bold text-primary">
                 Abdalrahman Hosny
-              </a>
+              </Link>
             </span>
           </div>
           <span className="uppercase tracking-widest text-[9px] opacity-70">
