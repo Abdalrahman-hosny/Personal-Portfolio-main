@@ -143,7 +143,7 @@ export const projects = [
     description: "Point-of-sale and accounting dashboard for a perfume store: touch cashier with cart and payment, inventory across oils, alcohol and bottles, a mixing lab for custom recipes, CRM and reports.",
     tech: ["React", "Vite", "Bootstrap", "Recharts"],
     github: "",
-    demo: "",
+    demo: "https://prefeum-system-henna.vercel.app",
     image: "/projects/perfume-pos.png",
     details: "Arabic RTL dashboard for a luxury perfume store: sales overview with charts, touch POS, inventory and low-stock alerts, recipe builder with live cost calculation, customers with loyalty points, reports and staff performance. Runs on mock data, ready for a backend.",
   },
